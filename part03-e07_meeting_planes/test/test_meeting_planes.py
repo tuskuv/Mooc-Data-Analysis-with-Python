@@ -4,7 +4,8 @@ import unittest
 from unittest.mock import patch
 
 import numpy as np
-from numpy.linalg.linalg import LinAlgError
+from numpy.linalg import LinAlgError
+#was from numpy.linalg.linalg import LinAlgError
 
 from tmc import points
 
